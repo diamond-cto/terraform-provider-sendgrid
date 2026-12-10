@@ -60,6 +60,9 @@ func (p *SendGridProvider) Resources(_ context.Context) []func() resource.Resour
 	return []func() resource.Resource{
 		NewSSOTeammateResource,
 		NewSubuserResource,
+		NewDomainAuthenticationResource,
+		NewDomainAuthenticationSubuserResource,
+		NewDomainAuthenticationValidationResource,
 	}
 }
 
